@@ -1,0 +1,10 @@
+Hibernate là ORM → nó cần định danh duy nhất mỗi bản ghi trong bảng.
+@Id = khóa chính (Primary Key)
+Dùng để:
+- Phân biệt các object trong bộ nhớ (Session cache)
+- Thực hiện CRUD (update/xóa phải biết record nào)
+- Mapping 1–1 giữa Object <=> Row
+
+Nếu không có @Id, Hibernate không biết object này đại diện cho dòng nào trong DB
+
+"No identifier specified for entity"
